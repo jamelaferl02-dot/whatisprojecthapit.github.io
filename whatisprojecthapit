@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project HAPIT | 3Zero Club BCNHS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-teal: #3EA99F;
+            --navy-blue: #0D2E5C;
+            --parchment: #F9F7F2;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-teal);
+            color: var(--navy-blue);
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Libre Baskerville', "Times New Roman", serif;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .heritage-border {
+            border-left: 4px solid var(--navy-blue);
+            padding-left: 1.5rem;
+        }
+
+        .drop-cap::first-letter {
+            font-family: 'Libre Baskerville', serif;
+            float: left;
+            font-size: 3.5rem;
+            line-height: 1;
+            padding-right: 10px;
+            color: var(--primary-teal);
+        }
+    </style>
+</head>
+<body class="min-h-screen py-8 px-4 sm:px-6 lg:px-8">
+
+    <div class="max-w-4xl mx-auto">
+        
+        <article class="glass-panel shadow-2xl rounded-2xl overflow-hidden">
+            
+            <header class="bg-white border-b border-gray-100 p-8 md:p-12 text-center">
+                <div class="inline-block px-4 py-1 border border-[#0D2E5C] text-[10px] tracking-[0.2em] uppercase mb-4 font-bold">
+                    Official 3Zero Club Initiative
+                </div>
+                <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-4">
+                    What is 3Zero Club-BCNHS' <br>
+                    <span class="text-[#3EA99F]">Project HAPIT?</span>
+                </h1>
+                <p class="serif italic text-lg opacity-75">
+                    "Heritage Awareness Program through Immersive Tours"
+                </p>
+            </header>
+
+            <div class="p-8 md:p-16 space-y-10 text-gray-800 leading-relaxed">
+                
+                <section class="space-y-4">
+                    <p class="drop-cap text-lg">
+                        The 3ZERO Club, inspired by Nobel Peace Laureate Professor Muhammad Yunus’s vision, strives to help build a world shaped by three core goals: zero net carbon emissions, zero wealth concentration to end poverty, and zero unemployment through the promotion of entrepreneurship.
+                    </p>
+                    <p class="text-lg">
+                        To support this mission, a global network of youth-led 3ZERO Clubs is being formed, each consisting of five self-organized members who select their own initiatives that contribute to creating a three-zero world.
+                    </p>
+                </section>
+
+                <section class="heritage-border">
+                    <h3 class="serif font-bold text-xl mb-3 uppercase tracking-wide">Establishment & Team</h3>
+                    <p class="text-lg">
+                        Established in 2024, the <strong>BCNHS Chapter</strong> was founded by five dedicated members: 
+                        <span class="italic">Mikiesha Angelica De Ocampo, Jamela Ferl Anida, Aerith Gale, Kienzyl Faith Juarada, and Kathleen Rose De Leon.</span>
+                    </p>
+                    <p class="mt-4 text-lg">
+                        Together, they developed <strong>Project HAPIT</strong>, a heritage walk business that guides students and history enthusiasts through culturally significant neighborhoods, highlighting landmarks, local traditions, and community stories.
+                    </p>
+                </section>
+
+                <section class="space-y-4">
+                    <h3 class="serif font-bold text-xl mb-2 text-[#3EA99F]">Addressing Cultural Erosion</h3>
+                    <p class="text-lg">
+                        Project HAPIT responds to the growing issues of cultural erosion and the neglect of heritage sites. Through immersive, educational tours, it reconnects people with their cultural roots, preserves traditions, and strengthens community identity amid rapid social changes.
+                    </p>
+                </section>
+
+                <section class="bg-[#F9F7F2] p-6 rounded-xl border border-gray-200">
+                    <h3 class="serif font-bold text-xl mb-4">Alignment with SDG 11</h3>
+                    <p class="text-md italic text-gray-700">
+                        "Sustainable Cities and Communities"
+                    </p>
+                    <ul class="mt-4 space-y-3 text-md">
+                        <li class="flex items-start">
+                            <span class="text-[#3EA99F] mr-2">✦</span>
+                            <span><strong>Zero Carbon:</strong> Encouraging walking over motorized transport.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#3EA99F] mr-2">✦</span>
+                            <span><strong>Zero Poverty:</strong> Supporting local artisans and small businesses.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#3EA99F] mr-2">✦</span>
+                            <span><strong>Zero Unemployment:</strong> Creating roles for community guides and educators.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <footer class="text-center pt-8 border-t border-gray-100">
+                    <p class="serif italic text-xl text-[#0D2E5C]">
+                        "Through creativity, initiative, and deep respect for cultural heritage, young people contribute to a three-zero world."
+                    </p>
+                    <div class="mt-6 flex justify-center space-x-4 text-[10px] font-bold uppercase tracking-widest opacity-50">
+                        <span>Heritage Awareness</span>
+                        <span>•</span>
+                        <span>Sustainability</span>
+                        <span>•</span>
+                        <span>Community</span>
+                    </div>
+                </footer>
+
+            </div>
+        </article>
+
+        <div class="mt-8 text-center">
+            <button class="text-white/60 hover:text-white text-xs uppercase tracking-widest transition">
+                Admin Login — Project Pathfinder
+            </button>
+        </div>
+    </div>
+
+</body>
+</html>
